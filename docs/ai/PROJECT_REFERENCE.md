@@ -52,7 +52,7 @@ Wrap each call in `function_exists()` with a safe fallback.
 - **Commerce, payments:** `cbcommerce_payments_ready()`, `cbcommerce_india_payments_ready()`, `cbcommerce_level_id()`, `cbcommerce_checkout_url()`, `cbcommerce_promo_offer()`
 - **Commerce, member:** `cbcommerce_member_home_url()`, `cbcommerce_member_profile_url()`, `cbcommerce_profile_edit_url()`, `cbcommerce_get_course_progress()`, `cbcommerce_set_course_progress()`, `cbcommerce_get_user_course_progress()`, `cbcommerce_subscribe_mailpoet()`, `cbcommerce_mailpoet_list_id()`, `cbcommerce_allowed_interests()`
 - **AJAX:** `cbcommerce_start_course` and the member forms use the `cbcommerce_member` nonce from `cbMemberData` in `member.js`. The plugin owns the handlers.
-- **Third party:** Paid Memberships Pro (`pmpro_*`), Knit Pay, MailPoet, WP Social by Wpmet, Yoast SEO. Some older documents say Nextend Social Login; the code integrates WP Social.
+- **Third party:** Paid Memberships Pro (`pmpro_*`), Knit Pay, MailPoet, WP Social by Wpmet, Yoast SEO.
 
 ## CSS load order
 
@@ -66,7 +66,7 @@ Wrap each call in `function_exists()` with a safe fallback.
 8. `course-landing.css`: single course only (priority 100)
 9. `account.css`: sign-in dialog, plans, newsletter, My learning (priority 100)
 
-`member-dashboard.css` is not enqueued by the theme. Check before editing it. `editor.css` styles the WordPress editor only.
+`editor.css` styles the WordPress editor only.
 
 | Class prefix | Use |
 |---|---|

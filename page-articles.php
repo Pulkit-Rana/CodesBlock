@@ -5,6 +5,10 @@
  * @package CodesBlock
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 get_header();
 
 $current_category = isset( $_GET['article_category'] ) ? sanitize_text_field( wp_unslash( $_GET['article_category'] ) ) : '';

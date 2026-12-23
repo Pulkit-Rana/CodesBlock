@@ -111,7 +111,7 @@ jobs:
           const fs = require("fs");
           const vm = require("vm");
           const glob = require("path");
-          const jsFiles = ["assets/js/main.js", "assets/js/member.js", "assets/js/course-portal.js", "assets/js/course-learning.js"];
+          const jsFiles = ["assets/js/main.js", "assets/js/member.js", "assets/js/course-portal.js", "assets/js/course-learning.js", "assets/js/course-landing.js"];
           let errors = 0;
           for (const file of jsFiles) {
             if (fs.existsSync(file)) {

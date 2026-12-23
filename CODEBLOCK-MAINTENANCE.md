@@ -12,7 +12,7 @@
 - **Memberships and orders:** **Memberships** (Paid Memberships Pro).
 - **Payments:** **Knit Pay** and the configured gateway settings.
 - **Newsletter:** **MailPoet**.
-- **Social sign-in:** **Settings → Nextend Social Login**.
+- **Social sign-in:** **WP Social → Social Login → Providers**.
 - **Analytics and SEO:** use the installed Site Kit, Clarity, and Yoast screens.
 
 WordPress stores this content and configuration in its database. Uploaded images and other media live under `wp-content/uploads`. Back these up and migrate them separately from the GitHub theme repository.

@@ -97,7 +97,7 @@ function codesblock_course_portal_assets() {
 	/* Pass course-specific data only when the current visitor may view the course. */
 	if ( is_singular( 'course' ) ) {
 		$post_id         = get_the_ID();
-		$user_can_access = ! function_exists( 'codesblock_user_can_view_protected_content' ) || codesblock_user_can_view_protected_content( $post_id );
+		$user_can_access = function_exists( 'codesblock_user_can_view_protected_content' ) && codesblock_user_can_view_protected_content( $post_id );
 		$ai_faqs_raw     = $user_can_access ? get_post_meta( $post_id, '_course_ai_faqs', true ) : '';
 		$ai_faqs         = $ai_faqs_raw ? json_decode( $ai_faqs_raw, true ) : array();
 

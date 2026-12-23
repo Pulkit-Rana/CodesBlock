@@ -5,6 +5,10 @@
  * @package CodesBlock
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $course_count        = (int) wp_count_posts( 'course' )->publish;
 $free_course_query   = new WP_Query(
 	array(

@@ -5,6 +5,10 @@
  * @package CodesBlock
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 get_header();
 ?>
 <main id="main" class="archive-main">

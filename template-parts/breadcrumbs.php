@@ -7,6 +7,10 @@
  * @var array{items?: array<int, array{label: string, url: string}>, current?: string} $args
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $items   = isset( $args['items'] ) && is_array( $args['items'] ) ? $args['items'] : array();
 $current = isset( $args['current'] ) ? trim( (string) $args['current'] ) : '';
 

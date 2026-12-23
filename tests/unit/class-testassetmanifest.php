@@ -22,7 +22,6 @@ class TestAssetManifest extends CBTestCase {
 		$css_assets = array(
 			'assets/css/main.css',
 			'assets/css/member.css',
-			'assets/css/member-dashboard.css',
 			'assets/css/polish.css',
 			'assets/css/responsive.css',
 			'assets/css/course-portal.css',

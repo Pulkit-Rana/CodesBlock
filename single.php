@@ -5,6 +5,10 @@
  * @package CodesBlock
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 get_header();
 
 function codesblock_prepare_article_content( $content ) {

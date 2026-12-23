@@ -5,6 +5,10 @@
  * @package CodesBlock
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $lesson_id = get_queried_object_id();
 $course_id = function_exists( 'cbcore_get_lesson_course_id' ) ? cbcore_get_lesson_course_id( $lesson_id ) : 0;
 

@@ -5,6 +5,10 @@
  * @package CodesBlock
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $categories = get_the_category();
 ?>
 <article <?php post_class( 'featured-article-card glass-panel' ); ?>>

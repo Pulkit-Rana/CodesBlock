@@ -4,6 +4,10 @@
  *
  * @package CodesBlock
  */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 ?>
 <article <?php post_class( 'post-card' ); ?>>
 	<a class="post-card-media" href="<?php the_permalink(); ?>" aria-label="<?php the_title_attribute(); ?>">

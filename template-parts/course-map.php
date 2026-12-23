@@ -7,6 +7,10 @@
  * @package CodesBlock
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $course_id = isset( $args['course_id'] ) ? absint( $args['course_id'] ) : 0;
 $lesson_id = isset( $args['lesson_id'] ) ? absint( $args['lesson_id'] ) : 0;
 
@@ -75,7 +79,7 @@ $progress_percent = $planned_total && $current_step ? max( 2, round( ( $current_
 
 $is_editor        = current_user_can( 'edit_post', $course_id );
 $is_member        = function_exists( 'cbcommerce_is_frontend_member' ) ? cbcommerce_is_frontend_member() : is_user_logged_in();
-$has_access       = function_exists( 'codesblock_user_can_view_protected_content' ) ? codesblock_user_can_view_protected_content( $course_id ) : true;
+$has_access       = function_exists( 'codesblock_user_can_view_protected_content' ) ? codesblock_user_can_view_protected_content( $course_id ) : false;
 $can_open_lessons = $is_editor || ( $is_member && $has_access );
 
 $sidebar_id       = 'cb-sticky-course-sidebar-' . $course_id;
