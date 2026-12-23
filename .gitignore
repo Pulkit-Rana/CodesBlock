@@ -93,3 +93,7 @@ coverage/
 test-results/
 .scannerwork/
 
+
+# Personal Claude Code files
+CLAUDE.local.md
+.claude/settings.local.json
